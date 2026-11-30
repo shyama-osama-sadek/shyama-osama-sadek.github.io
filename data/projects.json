@@ -20,6 +20,23 @@
    "objectives_ar": "أن يشرح المتعلم متفاعلات البناء الضوئي ونواتجه، ويقرأ معادلة الجلوكوز، ويقارنها مع التنفس الخلوي."
   },
   {
+   "title_en": "AI video sample: hologram meeting",
+   "title_ar": "فيديو بالذكاء الاصطناعي: اجتماع بالهولوجرام",
+   "summary_en": "A short AI-generated video of a futuristic business meeting around a table, with a holographic data display above it.",
+   "summary_ar": "فيديو قصير مُنتَج بالذكاء الاصطناعي لاجتماع عمل مستقبلي حول طاولة، مع شاشة بيانات هولوجرام فوقها.",
+   "role_en": "",
+   "role_ar": "",
+   "tools_en": "",
+   "tools_ar": "",
+   "result_en": "",
+   "result_ar": "",
+   "image": "media/hologram-meeting-poster.jpg",
+   "video": "media/hologram-meeting.mp4",
+   "link": "",
+   "note_en": "Made with AI assistance",
+   "note_ar": "بمساعدة الذكاء الاصطناعي"
+  },
+  {
    "title_en": "Graduation project: Digital Library",
    "title_ar": "مشروع التخرج: المكتبة الرقمية",
    "summary_en": "Faculty of Specific Education, Ain Shams University. A digital system for managing academic resources and giving online access to them.",
