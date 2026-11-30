@@ -1,6 +1,23 @@
 {
  "projects": [
   {
+   "title_en": "Educational motion video: Photosynthesis",
+   "title_ar": "فيديو موشن تعليمي: البناء الضوئي",
+   "summary_en": "A short motion-graphics science lesson explaining photosynthesis for prep-stage learners: the raw materials, the glucose equation, and a visual comparison with cellular respiration.",
+   "summary_ar": "درس علوم قصير بالموشن جرافيك يشرح عملية البناء الضوئي لطلاب المرحلة الإعدادية: المواد اللازمة، معادلة الجلوكوز، ومقارنة مرئية مع التنفس الخلوي.",
+   "role_en": "Instructional design, script, visual direction and review",
+   "role_ar": "التصميم التعليمي والسيناريو والإخراج البصري والمراجعة",
+   "tools_en": "AI-assisted illustration, voiceover and motion, refined over nine review rounds",
+   "tools_ar": "رسم وتعليق صوتي وموشن بمساعدة الذكاء الاصطناعي، مع تطوير على تسع جولات مراجعة",
+   "result_en": "",
+   "result_ar": "",
+   "image": "media/photosynthesis-poster.jpg",
+   "video": "media/photosynthesis-v9.mp4",
+   "link": "",
+   "note_en": "Made with AI assistance",
+   "note_ar": "بمساعدة الذكاء الاصطناعي"
+  },
+  {
    "title_en": "Graduation project: Digital Library",
    "title_ar": "مشروع التخرج: المكتبة الرقمية",
    "summary_en": "Faculty of Specific Education, Ain Shams University. A digital system for managing academic resources and giving online access to them.",
