@@ -1,387 +1,387 @@
 {
- "name": "Shyama Osama Sadek",
- "email": "Shymaaosama07@gmail.com",
- "ui": {
-  "title": {
-   "en": "Shyama Osama Sadek | Instructional Designer and E-Learning Developer",
-   "ar": "Shyama Osama Sadek | مصممة تعليمية ومطوّرة محتوى إلكتروني"
-  },
-  "switch": {
-   "en": "العربية",
-   "ar": "English"
-  },
-  "nav": {
-   "about": {
-    "en": "About",
-    "ar": "عني"
-   },
-   "services": {
-    "en": "Skills",
-    "ar": "المهارات"
-   },
-   "projects": {
-    "en": "Projects",
-    "ar": "المشاريع"
-   },
-   "experience": {
-    "en": "Experience",
-    "ar": "الخبرات"
-   },
-   "education": {
-    "en": "Education",
-    "ar": "التعليم"
-   },
-   "ai": {
-    "en": "AI in learning",
-    "ar": "الذكاء الاصطناعي"
-   },
-   "contact": {
-    "en": "Contact",
-    "ar": "تواصل"
-   }
-  },
-  "role": {
-   "en": "E-Learning Developer | Instructional Designer",
-   "ar": "مطوّرة تعلّم إلكتروني | مصممة تعليمية"
-  },
-  "tagline": {
-   "en": "I design and develop engaging, interactive learning experiences using Articulate Storyline 360 and AI-powered educational tools.",
-   "ar": "أصمّم وأطوّر تجارب تعلّم تفاعلية وجذابة باستخدام Articulate Storyline 360 وأدوات الذكاء الاصطناعي التعليمية."
-  },
-  "cta1": {
-   "en": "View My Projects",
-   "ar": "مشاريعي"
-  },
-  "cta2": {
-   "en": "Download My CV",
-   "ar": "تحميل السيرة الذاتية"
-  },
-  "aboutH": {
-   "en": "About Me",
-   "ar": "نبذة عني"
-  },
-  "about": [
-   {
-    "en": "I am an E-Learning Developer with practical experience in developing interactive learning content and supporting e-learning quality assurance.",
-    "ar": "أنا مطوّرة تعلّم إلكتروني بخبرة عملية في تطوير محتوى تعليمي تفاعلي ودعم جودة التعلّم الإلكتروني."
-   },
-   {
-    "en": "I specialize in Articulate Storyline 360, interactive learning activities, assessments, and AI-powered educational content creation.",
-    "ar": "أتخصص في Articulate Storyline 360، والأنشطة التعليمية التفاعلية، والتقييمات، وإنشاء محتوى تعليمي مدعوم بالذكاء الاصطناعي."
-   },
-   {
-    "en": "I am passionate about transforming complex information into engaging, learner-centered experiences that support effective learning outcomes.",
-    "ar": "أستمتع بتحويل المعلومات المعقدة إلى تجارب تعلّم جذابة تتمحور حول المتعلم وتدعم نتائج تعلّم فعّالة."
-   }
-  ],
-  "facts": [
-   {
-    "k": {
-     "en": "Languages",
-     "ar": "اللغات"
-    },
-    "v": {
-     "en": "Arabic (mother tongue), English (very good), German (good), Sign language (good)",
-     "ar": "العربية (لغة أم)، الإنجليزية (جيد جدًا)، الألمانية (جيد)، لغة الإشارة (جيد)"
-    }
-   },
-   {
-    "k": {
-     "en": "Based in",
-     "ar": "المكان"
-    },
-    "v": {
-     "en": "Cairo, Egypt",
-     "ar": "القاهرة، مصر"
-    }
-   }
-  ],
-  "servicesH": {
-   "en": "Skills",
-   "ar": "المهارات"
-  },
-  "services": [
-   {
-    "h": {
-     "en": "E-Learning Development",
-     "ar": "تطوير التعلّم الإلكتروني"
-    },
-    "items": [
-     {
-      "en": "Articulate Storyline 360",
-      "ar": "Articulate Storyline 360"
-     },
-     {
-      "en": "Interactive Learning Design",
-      "ar": "تصميم تعلّم تفاعلي"
-     },
-     {
-      "en": "Quiz & Assessment Development",
-      "ar": "تطوير الاختبارات والتقييمات"
-     },
-     {
-      "en": "SCORM Publishing",
-      "ar": "نشر الدورات بمعيار SCORM"
-     },
-     {
-      "en": "LMS Integration",
-      "ar": "التكامل مع أنظمة إدارة التعلّم LMS"
-     }
-    ]
-   },
-   {
-    "h": {
-     "en": "AI & Content Creation",
-     "ar": "الذكاء الاصطناعي وصناعة المحتوى"
-    },
-    "items": [
-     {
-      "en": "AI Image Generation",
-      "ar": "توليد الصور بالذكاء الاصطناعي"
-     },
-     {
-      "en": "AI Video Creation",
-      "ar": "إنشاء الفيديو بالذكاء الاصطناعي"
-     },
-     {
-      "en": "Microsoft Copilot",
-      "ar": "Microsoft Copilot"
-     },
-     {
-      "en": "Educational Storyboarding",
-      "ar": "السيناريو التعليمي (Storyboard)"
-     }
-    ]
-   },
-   {
-    "h": {
-     "en": "Design & Multimedia",
-     "ar": "التصميم والوسائط المتعددة"
-    },
-    "items": [
-     {
-      "en": "Adobe Illustrator",
-      "ar": "Adobe Illustrator"
-     },
-     {
-      "en": "VideoScribe",
-      "ar": "VideoScribe"
-     },
-     {
-      "en": "Freepik",
-      "ar": "Freepik"
-     },
-     {
-      "en": "Basic Video Editing",
-      "ar": "مونتاج فيديو أساسي"
-     }
-    ]
-   }
-  ],
-  "experienceH": {
-   "en": "Experience",
-   "ar": "الخبرات"
-  },
-  "jobs": [
-   {
-    "date": {
-     "en": "November 2025 - Present",
-     "ar": "نوفمبر 2025 - الآن"
-    },
+  "name": "Shyama Osama Sadek",
+  "email": "Shymaaosama07@gmail.com",
+  "ui": {
     "title": {
-     "en": "E-Learning Developer",
-     "ar": "مطوّرة تعلّم إلكتروني"
+      "en": "Shyama Osama Sadek | Instructional Designer and E-Learning Developer",
+      "ar": "Shyama Osama Sadek | مصممة تعليمية ومطوّرة محتوى إلكتروني"
     },
-    "org": "Dolph",
-    "points": [
-     {
-      "en": "Developing interactive e-learning content using Articulate Storyline 360.",
-      "ar": "تطوير محتوى تعلّم إلكتروني تفاعلي باستخدام Articulate Storyline 360."
-     },
-     {
-      "en": "Creating interactive learning activities and assessments.",
-      "ar": "إنشاء أنشطة تعليمية تفاعلية وتقييمات."
-     },
-     {
-      "en": "Supporting the development of engaging digital learning experiences.",
-      "ar": "دعم تطوير تجارب تعلّم رقمية جذابة."
-     }
-    ]
-   },
-   {
-    "date": {
-     "en": "November 2024 - October 2025",
-     "ar": "نوفمبر 2024 - أكتوبر 2025"
+    "switch": {
+      "en": "العربية",
+      "ar": "English"
     },
-    "title": {
-     "en": "E-Learning Specialist & Quality Assurance",
-     "ar": "أخصائية تعلّم إلكتروني وضمان الجودة"
+    "nav": {
+      "about": {
+        "en": "About",
+        "ar": "عني"
+      },
+      "services": {
+        "en": "Skills",
+        "ar": "المهارات"
+      },
+      "projects": {
+        "en": "Projects",
+        "ar": "المشاريع"
+      },
+      "experience": {
+        "en": "Experience",
+        "ar": "الخبرات"
+      },
+      "education": {
+        "en": "Education",
+        "ar": "التعليم"
+      },
+      "ai": {
+        "en": "AI in learning",
+        "ar": "الذكاء الاصطناعي"
+      },
+      "contact": {
+        "en": "Contact",
+        "ar": "تواصل"
+      }
     },
-    "org": "Maharat",
-    "points": [
-     {
-      "en": "Reviewed e-learning content to ensure quality and consistency.",
-      "ar": "مراجعة محتوى التعلّم الإلكتروني لضمان الجودة والاتساق."
-     },
-     {
-      "en": "Supported quality assurance processes for digital learning materials.",
-      "ar": "دعم عمليات ضمان الجودة للمواد التعليمية الرقمية."
-     },
-     {
-      "en": "Created visual learning assets using AI-powered tools.",
-      "ar": "إنشاء مواد تعلّم بصرية باستخدام أدوات الذكاء الاصطناعي."
-     },
-     {
-      "en": "Worked with educational multimedia tools, including VideoScribe.",
-      "ar": "العمل بأدوات الوسائط التعليمية، ومنها VideoScribe."
-     }
-    ]
-   }
-  ],
-  "aiH": {
-   "en": "AI in learning",
-   "ar": "الذكاء الاصطناعي في التعلّم"
-  },
-  "aiIntro": {
-   "en": "I use generative AI to support learning content, and check results against the learning goal.",
-   "ar": "أستخدم الذكاء الاصطناعي التوليدي لدعم المحتوى التعليمي، وأراجع النتائج مقابل هدف التعلّم."
-  },
-  "ai": [
-   {
-    "h": {
-     "en": "Training",
-     "ar": "التدريب"
+    "role": {
+      "en": "E-Learning Developer | Instructional Designer",
+      "ar": "مطوّرة تعلّم إلكتروني | مصممة تعليمية"
     },
-    "t": {
-     "en": "Digital Teacher Preparation Using Generative AI, Jusoor Platform and ZAKIRLY Academy, April - May 2026. 50 training hours on AI tools for content creation, lesson design and teaching.",
-     "ar": "إعداد المعلم الرقمي باستخدام الذكاء الاصطناعي التوليدي، منصة جسور وأكاديمية ZAKIRLY، أبريل - مايو 2026. 50 ساعة تدريبية على أدوات الذكاء الاصطناعي لإنشاء المحتوى وتصميم الدروس والتدريس."
+    "tagline": {
+      "en": "I design and develop engaging, interactive learning experiences using Articulate Storyline 360 and AI-powered educational tools.",
+      "ar": "أصمّم وأطوّر تجارب تعلّم تفاعلية وجذابة باستخدام Articulate Storyline 360 وأدوات الذكاء الاصطناعي التعليمية."
+    },
+    "cta1": {
+      "en": "View My Projects",
+      "ar": "مشاريعي"
+    },
+    "cta2": {
+      "en": "Download My CV",
+      "ar": "تحميل السيرة الذاتية"
+    },
+    "aboutH": {
+      "en": "About Me",
+      "ar": "نبذة عني"
+    },
+    "about": [
+      {
+        "en": "I am an E-Learning Developer with practical experience in developing interactive learning content and supporting e-learning quality assurance.",
+        "ar": "أنا مطوّرة تعلّم إلكتروني بخبرة عملية في تطوير محتوى تعليمي تفاعلي ودعم جودة التعلّم الإلكتروني."
+      },
+      {
+        "en": "I specialize in Articulate Storyline 360, interactive learning activities, assessments, and AI-powered educational content creation.",
+        "ar": "أتخصص في Articulate Storyline 360، والأنشطة التعليمية التفاعلية، والتقييمات، وإنشاء محتوى تعليمي مدعوم بالذكاء الاصطناعي."
+      },
+      {
+        "en": "I am passionate about transforming complex information into engaging, learner-centered experiences that support effective learning outcomes.",
+        "ar": "أستمتع بتحويل المعلومات المعقدة إلى تجارب تعلّم جذابة تتمحور حول المتعلم وتدعم نتائج تعلّم فعّالة."
+      }
+    ],
+    "facts": [
+      {
+        "k": {
+          "en": "Languages",
+          "ar": "اللغات"
+        },
+        "v": {
+          "en": "Arabic (mother tongue), English (very good), German (good), Sign language (good)",
+          "ar": "العربية (لغة أم)، الإنجليزية (جيد جدًا)، الألمانية (جيد)، لغة الإشارة (جيد)"
+        }
+      },
+      {
+        "k": {
+          "en": "Based in",
+          "ar": "المكان"
+        },
+        "v": {
+          "en": "Cairo, Egypt",
+          "ar": "القاهرة، مصر"
+        }
+      }
+    ],
+    "servicesH": {
+      "en": "Skills",
+      "ar": "المهارات"
+    },
+    "services": [
+      {
+        "h": {
+          "en": "E-Learning Development",
+          "ar": "تطوير التعلّم الإلكتروني"
+        },
+        "items": [
+          {
+            "en": "Articulate Storyline 360",
+            "ar": "Articulate Storyline 360"
+          },
+          {
+            "en": "Interactive Learning Design",
+            "ar": "تصميم تعلّم تفاعلي"
+          },
+          {
+            "en": "Quiz & Assessment Development",
+            "ar": "تطوير الاختبارات والتقييمات"
+          },
+          {
+            "en": "SCORM Publishing",
+            "ar": "نشر الدورات بمعيار SCORM"
+          },
+          {
+            "en": "LMS Integration",
+            "ar": "التكامل مع أنظمة إدارة التعلّم LMS"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "AI & Content Creation",
+          "ar": "الذكاء الاصطناعي وصناعة المحتوى"
+        },
+        "items": [
+          {
+            "en": "AI Image Generation",
+            "ar": "توليد الصور بالذكاء الاصطناعي"
+          },
+          {
+            "en": "AI Video Creation",
+            "ar": "إنشاء الفيديو بالذكاء الاصطناعي"
+          },
+          {
+            "en": "Microsoft Copilot",
+            "ar": "Microsoft Copilot"
+          },
+          {
+            "en": "Educational Storyboarding",
+            "ar": "السيناريو التعليمي (Storyboard)"
+          }
+        ]
+      },
+      {
+        "h": {
+          "en": "Design & Multimedia",
+          "ar": "التصميم والوسائط المتعددة"
+        },
+        "items": [
+          {
+            "en": "Adobe Illustrator",
+            "ar": "Adobe Illustrator"
+          },
+          {
+            "en": "VideoScribe",
+            "ar": "VideoScribe"
+          },
+          {
+            "en": "Freepik",
+            "ar": "Freepik"
+          },
+          {
+            "en": "Basic Video Editing",
+            "ar": "مونتاج فيديو أساسي"
+          }
+        ]
+      }
+    ],
+    "experienceH": {
+      "en": "Experience",
+      "ar": "الخبرات"
+    },
+    "jobs": [
+      {
+        "date": {
+          "en": "November 2025 - Present",
+          "ar": "نوفمبر 2025 - الآن"
+        },
+        "title": {
+          "en": "E-Learning Developer",
+          "ar": "مطوّرة تعلّم إلكتروني"
+        },
+        "org": "Dolph",
+        "points": [
+          {
+            "en": "Developing interactive e-learning content using Articulate Storyline 360.",
+            "ar": "تطوير محتوى تعلّم إلكتروني تفاعلي باستخدام Articulate Storyline 360."
+          },
+          {
+            "en": "Creating interactive learning activities and assessments.",
+            "ar": "إنشاء أنشطة تعليمية تفاعلية وتقييمات."
+          },
+          {
+            "en": "Supporting the development of engaging digital learning experiences.",
+            "ar": "دعم تطوير تجارب تعلّم رقمية جذابة."
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "November 2024 - October 2025",
+          "ar": "نوفمبر 2024 - أكتوبر 2025"
+        },
+        "title": {
+          "en": "E-Learning Specialist & Quality Assurance",
+          "ar": "أخصائية تعلّم إلكتروني وضمان الجودة"
+        },
+        "org": "Maharat",
+        "points": [
+          {
+            "en": "Reviewed e-learning content to ensure quality and consistency.",
+            "ar": "مراجعة محتوى التعلّم الإلكتروني لضمان الجودة والاتساق."
+          },
+          {
+            "en": "Supported quality assurance processes for digital learning materials.",
+            "ar": "دعم عمليات ضمان الجودة للمواد التعليمية الرقمية."
+          },
+          {
+            "en": "Created visual learning assets using AI-powered tools.",
+            "ar": "إنشاء مواد تعلّم بصرية باستخدام أدوات الذكاء الاصطناعي."
+          },
+          {
+            "en": "Worked with educational multimedia tools, including VideoScribe.",
+            "ar": "العمل بأدوات الوسائط التعليمية، ومنها VideoScribe."
+          }
+        ]
+      }
+    ],
+    "aiH": {
+      "en": "AI in learning",
+      "ar": "الذكاء الاصطناعي في التعلّم"
+    },
+    "aiIntro": {
+      "en": "I use generative AI to support learning content, and check results against the learning goal.",
+      "ar": "أستخدم الذكاء الاصطناعي التوليدي لدعم المحتوى التعليمي، وأراجع النتائج مقابل هدف التعلّم."
+    },
+    "ai": [
+      {
+        "h": {
+          "en": "Training",
+          "ar": "التدريب"
+        },
+        "t": {
+          "en": "Digital Teacher Preparation Using Generative AI, Jusoor Platform and ZAKIRLY Academy, April - May 2026. 50 training hours on AI tools for content creation, lesson design and teaching.",
+          "ar": "إعداد المعلم الرقمي باستخدام الذكاء الاصطناعي التوليدي، منصة جسور وأكاديمية ZAKIRLY، أبريل - مايو 2026. 50 ساعة تدريبية على أدوات الذكاء الاصطناعي لإنشاء المحتوى وتصميم الدروس والتدريس."
+        }
+      },
+      {
+        "h": {
+          "en": "In practice",
+          "ar": "في العمل"
+        },
+        "t": {
+          "en": "At Maharat: AI-generated images and videos and prompt writing for learning content, using Freepik AI, Microsoft Copilot, ChatGPT and Google Gemini.",
+          "ar": "في Maharat: صور وفيديوهات بالذكاء الاصطناعي وكتابة Prompts لمحتوى التعلّم، باستخدام Freepik AI وMicrosoft Copilot وChatGPT وGoogle Gemini."
+        }
+      }
+    ],
+    "toolsH": {
+      "en": "Tools",
+      "ar": "الأدوات"
+    },
+    "tools": [
+      "Articulate Storyline 360",
+      "Adobe Captivate",
+      "Illustrator",
+      "Photoshop",
+      "Premiere Pro",
+      "After Effects",
+      "Canva",
+      "CapCut",
+      "VideoScribe",
+      "Ani Maker",
+      "Freepik AI",
+      "Copilot",
+      "ChatGPT",
+      "Gemini",
+      "Microsoft Office",
+      "Google Forms",
+      "Blogger",
+      "Wix",
+      "CoSpaces",
+      "Wordwall",
+      "E-book",
+      "PDF",
+      "Visual Basic"
+    ],
+    "projectsH": {
+      "en": "Projects",
+      "ar": "المشاريع"
+    },
+    "projectsIntro": {
+      "en": "Selected work. More projects are added here over time.",
+      "ar": "أعمال مختارة. تُضاف مشاريع أخرى هنا مع الوقت."
+    },
+    "labels": {
+      "role": {
+        "en": "Role",
+        "ar": "الدور"
+      },
+      "tools": {
+        "en": "Tools",
+        "ar": "الأدوات"
+      },
+      "result": {
+        "en": "Result",
+        "ar": "النتيجة"
+      },
+      "link": {
+        "en": "View project",
+        "ar": "شاهد المشروع"
+      },
+      "objectives": {
+        "en": "Learning objectives",
+        "ar": "أهداف التعلّم"
+      },
+      "overview": {
+        "en": "Project overview",
+        "ar": "نبذة عن المشروع"
+      }
+    },
+    "contactH": {
+      "en": "Let's work together",
+      "ar": "لنعمل معًا"
+    },
+    "contact": {
+      "en": "Open to e-learning developer and instructional design roles.",
+      "ar": "متاحة لوظائف مطوّر محتوى إلكتروني والتصميم التعليمي."
+    },
+    "emailLabel": {
+      "en": "Email me",
+      "ar": "راسلني"
+    },
+    "tagline2": {
+      "en": "Turning learning content into meaningful and interactive experiences.",
+      "ar": "أحوّل المحتوى التعليمي إلى تجارب هادفة وتفاعلية."
+    },
+    "cta3": {
+      "en": "Contact me",
+      "ar": "تواصل معي"
+    },
+    "educationH": {
+      "en": "Education",
+      "ar": "التعليم"
+    },
+    "education": [
+      {
+        "date": {
+          "en": "Graduation year: 2021",
+          "ar": "سنة التخرج: 2021"
+        },
+        "title": {
+          "en": "Bachelor's Degree in Educational Technology",
+          "ar": "بكالوريوس تكنولوجيا التعليم"
+        },
+        "org": {
+          "en": "Faculty of Specific Education - Ain Shams University",
+          "ar": "كلية التربية النوعية - جامعة عين شمس"
+        },
+        "points": [
+          {
+            "en": "Grade: Very Good",
+            "ar": "التقدير: جيد جدًا"
+          }
+        ]
+      }
+    ],
+    "linkedin": "https://www.linkedin.com/in/shymaa-osama-848872213",
+    "linkedinLabel": {
+      "en": "LinkedIn",
+      "ar": "لينكدإن"
     }
-   },
-   {
-    "h": {
-     "en": "In practice",
-     "ar": "في العمل"
-    },
-    "t": {
-     "en": "At Maharat: AI-generated images and videos and prompt writing for learning content, using Freepik AI, Microsoft Copilot, ChatGPT and Google Gemini.",
-     "ar": "في Maharat: صور وفيديوهات بالذكاء الاصطناعي وكتابة Prompts لمحتوى التعلّم، باستخدام Freepik AI وMicrosoft Copilot وChatGPT وGoogle Gemini."
-    }
-   }
-  ],
-  "toolsH": {
-   "en": "Tools",
-   "ar": "الأدوات"
   },
-  "tools": [
-   "Articulate Storyline 360",
-   "Adobe Captivate",
-   "Illustrator",
-   "Photoshop",
-   "Premiere Pro",
-   "After Effects",
-   "Canva",
-   "CapCut",
-   "VideoScribe",
-   "Ani Maker",
-   "Freepik AI",
-   "Copilot",
-   "ChatGPT",
-   "Gemini",
-   "Microsoft Office",
-   "Google Forms",
-   "Blogger",
-   "Wix",
-   "CoSpaces",
-   "Wordwall",
-   "E-book",
-   "PDF",
-   "Visual Basic"
-  ],
-  "projectsH": {
-   "en": "Projects",
-   "ar": "المشاريع"
-  },
-  "projectsIntro": {
-   "en": "Selected work. More projects are added here over time.",
-   "ar": "أعمال مختارة. تُضاف مشاريع أخرى هنا مع الوقت."
-  },
-  "labels": {
-   "role": {
-    "en": "Role",
-    "ar": "الدور"
-   },
-   "tools": {
-    "en": "Tools",
-    "ar": "الأدوات"
-   },
-   "result": {
-    "en": "Result",
-    "ar": "النتيجة"
-   },
-   "link": {
-    "en": "View project",
-    "ar": "شاهد المشروع"
-   },
-   "objectives": {
-    "en": "Learning objectives",
-    "ar": "أهداف التعلّم"
-   },
-   "overview": {
-    "en": "Project overview",
-    "ar": "نبذة عن المشروع"
-   }
-  },
-  "contactH": {
-   "en": "Let's work together",
-   "ar": "لنعمل معًا"
-  },
-  "contact": {
-   "en": "Open to e-learning developer and instructional design roles.",
-   "ar": "متاحة لوظائف مطوّر محتوى إلكتروني والتصميم التعليمي."
-  },
-  "emailLabel": {
-   "en": "Email me",
-   "ar": "راسلني"
-  },
-  "tagline2": {
-   "en": "Turning learning content into meaningful and interactive experiences.",
-   "ar": "أحوّل المحتوى التعليمي إلى تجارب هادفة وتفاعلية."
-  },
-  "cta3": {
-   "en": "Contact me",
-   "ar": "تواصل معي"
-  },
-  "educationH": {
-   "en": "Education",
-   "ar": "التعليم"
-  },
-  "education": [
-   {
-    "date": {
-     "en": "Graduation year: 2021",
-     "ar": "سنة التخرج: 2021"
-    },
-    "title": {
-     "en": "Bachelor's Degree in Educational Technology",
-     "ar": "بكالوريوس تكنولوجيا التعليم"
-    },
-    "org": {
-     "en": "Faculty of Specific Education - Ain Shams University",
-     "ar": "كلية التربية النوعية - جامعة عين شمس"
-    },
-    "points": [
-     {
-      "en": "Grade: Very Good",
-      "ar": "التقدير: جيد جدًا"
-     }
-    ]
-   }
-  ],
-  "linkedin": "",
-  "linkedinLabel": {
-   "en": "LinkedIn",
-   "ar": "لينكدإن"
-  }
- },
- "cv": ""
+  "cv": "media/shyama-osama-sadek-cv.pdf"
 }
