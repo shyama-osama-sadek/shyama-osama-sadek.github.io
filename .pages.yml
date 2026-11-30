@@ -21,5 +21,8 @@ content:
           - { name: tools_ar, label: "الأدوات (عربي)", type: string }
           - { name: result_en, label: "Result you can confirm (English)", type: string }
           - { name: result_ar, label: "النتيجة (عربي)", type: string }
-          - { name: image, label: "Screenshot", type: image }
+          - { name: image, label: "Screenshot or video poster", type: image }
+          - { name: video, label: "Video file (media/...)", type: string }
+          - { name: note_en, label: "Badge note (English)", type: string }
+          - { name: note_ar, label: "ملاحظة شارة (عربي)", type: string }
           - { name: link, label: "Link to project (https://...)", type: string }
