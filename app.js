@@ -89,7 +89,7 @@ function render(){
 }
 document.getElementById("burger").addEventListener("click",function(){document.body.classList.toggle("nav-open")});
 document.getElementById("lang").addEventListener("click",function(){state.lang=state.lang==="en"?"ar":"en";save(state.lang);render();window.scrollTo(0,0)});
-Promise.all([fetch("data/site.json").then(function(r){return r.json()}),fetch("data/projects.json").then(function(r){return r.json()})]).then(function(d){
+Promise.all([fetch("data/site.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}),fetch("data/projects.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()})]).then(function(d){
  state.site=d[0];state.proj=d[1];
  var q=(location.search.match(/lang=(en|ar)/)||[])[1];state.lang=q||saved()||"en";render()
 }).catch(function(){document.getElementById("main").textContent="Could not load content."});
