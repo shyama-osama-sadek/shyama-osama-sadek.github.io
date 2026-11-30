@@ -31,8 +31,8 @@ function render(){
  x[1].appendChild(g);m.appendChild(x[0]);
  // projects
  x=sec("projects");x[1].appendChild(el("h2","",t(U.projectsH,l)));x[1].appendChild(el("p","",t(U.projectsIntro,l)));g=el("div","grid g2");g.style.marginTop="20px";
- state.proj.projects.forEach(function(p){
-  var title=p["title_"+l]||p.title_en;if(!title)return;
+ function card(p){
+  var title=p["title_"+l]||p.title_en;if(!title)return null;
   var c=el("article","card proj"),sh=el("div","shot");
   if(p.video){var vd=el("video");vd.controls=true;vd.preload="metadata";vd.playsInline=true;if(p.image)vd.poster=p.image;var vs=document.createElement("source");vs.src=p.video;vs.type="video/mp4";vd.appendChild(vs);sh.appendChild(vd)}
   else if(p.image){var im=el("img");im.src=p.image;im.alt=title;im.loading="lazy";sh.appendChild(im)}
@@ -41,8 +41,14 @@ function render(){
   var sm=p["summary_"+l]||p.summary_en;if(sm)pb.appendChild(el("p","",sm));
   [["role",U.labels.role],["objectives",U.labels.objectives],["tools",U.labels.tools],["result",U.labels.result]].forEach(function(k){var v=p[k[0]+"_"+l]||p[k[0]+"_en"];if(v){var d=el("div","meta");d.appendChild(el("b","",t(k[1],l)+": "));d.appendChild(document.createTextNode(v));pb.appendChild(d)}});
   if(p.link&&/^https?:\/\//.test(p.link)){var a=el("a","btn",t(U.labels.link,l));a.href=p.link;a.target="_blank";a.rel="noopener";pb.appendChild(a)}
-  c.appendChild(pb);g.appendChild(c)});
- x[1].appendChild(g);m.appendChild(x[0]);
+  c.appendChild(pb);return c}
+ var secs=state.proj.sections||[],used={};
+ secs.forEach(function(sc){var ps=state.proj.projects.filter(function(p){return p.section===sc.id&&(p["title_"+l]||p.title_en)});if(!ps.length)return;
+  used[sc.id]=1;var h3=el("h3","sec-h",sc["title_"+l]||sc.title_en);h3.style.margin="36px 0 0";x[1].appendChild(h3);
+  g=el("div","grid g2");g.style.marginTop="16px";ps.forEach(function(p){var c=card(p);if(c)g.appendChild(c)});x[1].appendChild(g)});
+ var rest=state.proj.projects.filter(function(p){return !used[p.section]&&(p["title_"+l]||p.title_en)});
+ if(rest.length){g=el("div","grid g2");g.style.marginTop="20px";rest.forEach(function(p){var c=card(p);if(c)g.appendChild(c)});x[1].appendChild(g)}
+ m.appendChild(x[0]);
  // experience
  x=sec("experience");x[1].appendChild(el("h2","",t(U.experienceH,l)));
  U.jobs.forEach(function(j){var r=el("div","job"),L=el("div");L.appendChild(el("div","d",t(j.date,l)));L.appendChild(el("h3","",t(j.title,l)));L.appendChild(el("div","o",j.org));
