@@ -39,8 +39,10 @@ function render(){
  state.proj.projects.forEach(function(p){
   var title=p["title_"+l]||p.title_en;if(!title)return;
   var c=el("article","card proj"),sh=el("div","shot");
-  if(p.image){var im=el("img");im.src=p.image;im.alt=title;im.loading="lazy";sh.appendChild(im)}
+  if(p.video){var vd=el("video");vd.controls=true;vd.preload="metadata";vd.playsInline=true;if(p.image)vd.poster=p.image;var vs=document.createElement("source");vs.src=p.video;vs.type="video/mp4";vd.appendChild(vs);sh.appendChild(vd)}
+  else if(p.image){var im=el("img");im.src=p.image;im.alt=title;im.loading="lazy";sh.appendChild(im)}
   c.appendChild(sh);var pb=el("div","pb");pb.appendChild(el("h3","",title));
+  var nt=p["note_"+l]||p.note_en;if(nt)pb.appendChild(el("span","badge",nt));
   var sm=p["summary_"+l]||p.summary_en;if(sm)pb.appendChild(el("p","",sm));
   [["role",U.labels.role],["tools",U.labels.tools],["result",U.labels.result]].forEach(function(k){var v=p[k[0]+"_"+l]||p[k[0]+"_en"];if(v){var d=el("div","meta");d.appendChild(el("b","",t(k[1],l)+": "));d.appendChild(document.createTextNode(v));pb.appendChild(d)}});
   if(p.link&&/^https?:\/\//.test(p.link)){var a=el("a","btn",t(U.labels.link,l));a.href=p.link;a.target="_blank";a.rel="noopener";pb.appendChild(a)}
