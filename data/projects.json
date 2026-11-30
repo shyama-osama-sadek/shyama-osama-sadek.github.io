@@ -39,6 +39,24 @@
    "section": "aivideo"
   },
   {
+   "title_en": "AI-Powered Product Commercial",
+   "title_ar": "إعلان منتج بالذكاء الاصطناعي",
+   "summary_en": "A short product commercial for LUMÉRA Radiance Serum, produced with AI-generated visuals and motion.",
+   "summary_ar": "إعلان قصير لسيروم LUMÉRA Radiance، أُنتج بمشاهد وموشن مولّدة بالذكاء الاصطناعي.",
+   "role_en": "",
+   "role_ar": "",
+   "tools_en": "",
+   "tools_ar": "",
+   "result_en": "",
+   "result_ar": "",
+   "image": "media/2-lumera-commercial-poster.jpg",
+   "video": "media/1-lumera-commercial.mp4",
+   "link": "",
+   "note_en": "Made with AI assistance",
+   "note_ar": "بمساعدة الذكاء الاصطناعي",
+   "section": "aivideo"
+  },
+  {
    "title_en": "Graduation project: Digital Library",
    "title_ar": "مشروع التخرج: المكتبة الرقمية",
    "summary_en": "Faculty of Specific Education, Ain Shams University. A digital system for managing academic resources and giving online access to them.",
@@ -50,8 +68,7 @@
    "result_en": "",
    "result_ar": "",
    "image": "",
-   "link": "",
-   "section": "elearning"
+   "link": ""
   }
  ],
  "sections": [
