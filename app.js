@@ -44,11 +44,24 @@ function render(){
   c.appendChild(pb);return c}
  var secs=state.proj.sections||[],used={};
  var soon={en:"Coming soon",ar:"قريبًا"};
- g=el("div","grid g2");g.style.marginTop="24px";g.style.alignItems="start";
+ g=el("div","secgrid");
+ var more={en:"View projects",ar:"عرض المشاريع"};
+ function openSec(sc,ps,opener){
+  var ov=el("div","secmodal");ov.setAttribute("role","dialog");ov.setAttribute("aria-modal","true");
+  var bx=el("div","secbox"),cl=el("button","secclose","×");cl.type="button";cl.setAttribute("aria-label",l==="ar"?"إغلاق":"Close");
+  bx.appendChild(cl);bx.appendChild(el("h3","",sc["title_"+l]||sc.title_en));
+  if(!ps.length){var e=el("p","",soon[l]);e.style.color="var(--mute)";bx.appendChild(e)}
+  ps.forEach(function(p){var c=card(p);if(c){c.style.marginTop="16px";c.style.borderTopColor="var(--sand)";c.classList.add("in");bx.appendChild(c)}});
+  ov.appendChild(bx);document.body.appendChild(ov);document.body.style.overflow="hidden";cl.focus();
+  function close(){document.removeEventListener("keydown",key);if(ov.parentNode)ov.parentNode.removeChild(ov);document.body.style.overflow="";if(opener)opener.focus()}
+  function key(ev){if(ev.key==="Escape")close()}
+  document.addEventListener("keydown",key);cl.addEventListener("click",close);ov.addEventListener("click",function(ev){if(ev.target===ov)close()})}
+ if(!document.getElementById("secstyle")){var st=document.createElement("style");st.id="secstyle";st.textContent=".secgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:24px}@media(max-width:700px){.secgrid{grid-template-columns:1fr}}button.seccard{font:inherit;color:inherit;text-align:start;cursor:pointer;width:100%;padding:24px;display:block}button.seccard:hover,button.seccard:focus-visible{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.12)}button.seccard .more{display:inline-block;margin-top:14px;font-weight:600}.secmodal{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:1000;display:flex;align-items:flex-start;justify-content:center;overflow-y:auto;padding:24px 14px}.secbox{position:relative;background:#fff;color:#222;border-radius:14px;max-width:760px;width:100%;padding:28px 22px;margin:auto}.secclose{position:absolute;top:10px;inset-inline-end:12px;border:0;background:transparent;font-size:30px;line-height:1;cursor:pointer;color:inherit}";document.head.appendChild(st)}
  secs.forEach(function(sc){var ps=state.proj.projects.filter(function(p){return p.section===sc.id&&(p["title_"+l]||p.title_en)});used[sc.id]=1;
-  var sc2=el("div","card seccard");sc2.style.padding="24px";sc2.appendChild(el("h3","",sc["title_"+l]||sc.title_en));
-  if(!ps.length){var e=el("p","",soon[l]);e.style.color="var(--mute)";e.style.margin="12px 0 0";sc2.appendChild(e)}
-  ps.forEach(function(p){var c=card(p);if(c){c.style.marginTop="16px";c.style.borderTopColor="var(--sand)";sc2.appendChild(c)}});g.appendChild(sc2)});
+  var sc2=el("button","card seccard");sc2.type="button";sc2.appendChild(el("h3","",sc["title_"+l]||sc.title_en));
+  var e=el("p","",ps.length?"":soon[l]);if(!ps.length){e.style.color="var(--mute)";e.style.margin="12px 0 0";sc2.appendChild(e)}
+  sc2.appendChild(el("span","more",more[l]+(l==="ar"?" ←":" →")));
+  sc2.addEventListener("click",function(){openSec(sc,ps,sc2)});g.appendChild(sc2)});
  x[1].appendChild(g);
  var rest=state.proj.projects.filter(function(p){return !used[p.section]&&(p["title_"+l]||p.title_en)});
  if(rest.length){g=el("div","grid g2");g.style.marginTop="20px";rest.forEach(function(p){var c=card(p);if(c)g.appendChild(c)});x[1].appendChild(g)}
