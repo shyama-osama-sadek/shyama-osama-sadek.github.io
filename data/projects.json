@@ -17,7 +17,8 @@
    "note_en": "Made with AI assistance",
    "note_ar": "بمساعدة الذكاء الاصطناعي",
    "objectives_en": "Explain the reactants and products of photosynthesis, read its glucose equation, and compare it with cellular respiration.",
-   "objectives_ar": "أن يشرح المتعلم متفاعلات البناء الضوئي ونواتجه، ويقرأ معادلة الجلوكوز، ويقارنها مع التنفس الخلوي."
+   "objectives_ar": "أن يشرح المتعلم متفاعلات البناء الضوئي ونواتجه، ويقرأ معادلة الجلوكوز، ويقارنها مع التنفس الخلوي.",
+   "section": "aivideo"
   },
   {
    "title_en": "AI video sample: hologram meeting",
@@ -34,7 +35,8 @@
    "video": "media/1-hologram-meeting.mp4",
    "link": "",
    "note_en": "Made with AI assistance",
-   "note_ar": "بمساعدة الذكاء الاصطناعي"
+   "note_ar": "بمساعدة الذكاء الاصطناعي",
+   "section": "aivideo"
   },
   {
    "title_en": "Graduation project: Digital Library",
@@ -48,8 +50,30 @@
    "result_en": "",
    "result_ar": "",
    "image": "",
-   "link": ""
+   "link": "",
+   "section": "elearning"
+  }
+ ],
+ "sections": [
+  {
+   "id": "elearning",
+   "title_en": "E-Learning Development",
+   "title_ar": "تطوير المحتوى التعليمي الإلكتروني"
+  },
+  {
+   "id": "interactive",
+   "title_en": "Interactive Learning Experiences",
+   "title_ar": "تجارب التعلم التفاعلية"
+  },
+  {
+   "id": "aivideo",
+   "title_en": "AI-Powered Video Production",
+   "title_ar": "إنتاج الفيديوهات بالذكاء الاصطناعي"
+  },
+  {
+   "id": "media",
+   "title_en": "Educational Media & Visual Design",
+   "title_ar": "الوسائط التعليمية والتصميم البصري"
   }
  ]
 }
-
