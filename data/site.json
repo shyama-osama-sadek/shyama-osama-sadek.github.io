@@ -16,20 +16,24 @@
     "ar": "عني"
    },
    "services": {
-    "en": "What I do",
-    "ar": "خدماتي"
+    "en": "Skills",
+    "ar": "المهارات"
+   },
+   "projects": {
+    "en": "Projects",
+    "ar": "المشاريع"
    },
    "experience": {
     "en": "Experience",
     "ar": "الخبرات"
    },
+   "education": {
+    "en": "Education",
+    "ar": "التعليم"
+   },
    "ai": {
     "en": "AI in learning",
     "ar": "الذكاء الاصطناعي"
-   },
-   "projects": {
-    "en": "Projects",
-    "ar": "المشاريع"
    },
    "contact": {
     "en": "Contact",
@@ -37,40 +41,40 @@
    }
   },
   "role": {
-   "en": "Instructional Designer and E-Learning Developer",
-   "ar": "مصممة تعليمية ومطوّرة محتوى إلكتروني"
+   "en": "E-Learning Developer | Instructional Designer",
+   "ar": "مطوّرة تعلّم إلكتروني | مصممة تعليمية"
   },
   "tagline": {
-   "en": "Interactive, SCORM-ready courses in Articulate Storyline 360, with AI-enhanced visuals and video.",
-   "ar": "دورات تفاعلية متوافقة مع SCORM باستخدام Articulate Storyline 360، مع صور وفيديوهات معززة بالذكاء الاصطناعي."
+   "en": "I design and develop engaging, interactive learning experiences using Articulate Storyline 360 and AI-powered educational tools.",
+   "ar": "أصمّم وأطوّر تجارب تعلّم تفاعلية وجذابة باستخدام Articulate Storyline 360 وأدوات الذكاء الاصطناعي التعليمية."
   },
   "cta1": {
-   "en": "View projects",
-   "ar": "شاهد المشاريع"
+   "en": "View My Projects",
+   "ar": "مشاريعي"
   },
   "cta2": {
-   "en": "Contact me",
-   "ar": "تواصل معي"
+   "en": "Download My CV",
+   "ar": "تحميل السيرة الذاتية"
   },
   "aboutH": {
-   "en": "About me",
-   "ar": "عني"
+   "en": "About Me",
+   "ar": "نبذة عني"
   },
-  "about": {
-   "en": "Instructional Designer and E-Learning Specialist who builds interactive digital content and AI-enhanced visual and video materials. I combine technology, AI and pedagogy to create engaging learning experiences that support learners and educational goals.",
-   "ar": "مصممة تعليمية وأخصائية تعلّم إلكتروني، أصنع محتوى رقميًا تفاعليًا ومواد بصرية وفيديو معززة بالذكاء الاصطناعي. أجمع بين التكنولوجيا والذكاء الاصطناعي والتربية لأقدّم تجارب تعلّم جذابة تدعم المتعلمين والأهداف التعليمية."
-  },
-  "facts": [
+  "about": [
    {
-    "k": {
-     "en": "Education",
-     "ar": "التعليم"
-    },
-    "v": {
-     "en": "Education Technology, Faculty of Specific Education, Ain Shams University, 2018 - 2021 (Very Good)",
-     "ar": "تكنولوجيا التعليم، كلية التربية النوعية، جامعة عين شمس، 2018 - 2021 (جيد جدًا)"
-    }
+    "en": "I am an E-Learning Developer with practical experience in developing interactive learning content and supporting e-learning quality assurance.",
+    "ar": "أنا مطوّرة تعلّم إلكتروني بخبرة عملية في تطوير محتوى تعليمي تفاعلي ودعم جودة التعلّم الإلكتروني."
    },
+   {
+    "en": "I specialize in Articulate Storyline 360, interactive learning activities, assessments, and AI-powered educational content creation.",
+    "ar": "أتخصص في Articulate Storyline 360، والأنشطة التعليمية التفاعلية، والتقييمات، وإنشاء محتوى تعليمي مدعوم بالذكاء الاصطناعي."
+   },
+   {
+    "en": "I am passionate about transforming complex information into engaging, learner-centered experiences that support effective learning outcomes.",
+    "ar": "أستمتع بتحويل المعلومات المعقدة إلى تجارب تعلّم جذابة تتمحور حول المتعلم وتدعم نتائج تعلّم فعّالة."
+   }
+  ],
+  "facts": [
    {
     "k": {
      "en": "Languages",
@@ -93,79 +97,83 @@
    }
   ],
   "servicesH": {
-   "en": "What I do",
-   "ar": "ما أقدّمه"
+   "en": "Skills",
+   "ar": "المهارات"
   },
   "services": [
    {
     "h": {
-     "en": "Design",
-     "ar": "التصميم"
+     "en": "E-Learning Development",
+     "ar": "تطوير التعلّم الإلكتروني"
     },
     "items": [
      {
-      "en": "Instructional design with ADDIE",
-      "ar": "تصميم تعليمي وفق نموذج ADDIE"
+      "en": "Articulate Storyline 360",
+      "ar": "Articulate Storyline 360"
      },
      {
-      "en": "Clear, measurable learning objectives",
-      "ar": "أهداف تعلّم واضحة وقابلة للقياس"
+      "en": "Interactive Learning Design",
+      "ar": "تصميم تعلّم تفاعلي"
      },
      {
-      "en": "Content analysis aligned with learner needs",
-      "ar": "تحليل المحتوى بما يناسب احتياجات المتعلمين"
+      "en": "Quiz & Assessment Development",
+      "ar": "تطوير الاختبارات والتقييمات"
      },
      {
-      "en": "Storyboards",
-      "ar": "السيناريو (Storyboard)"
+      "en": "SCORM Publishing",
+      "ar": "نشر الدورات بمعيار SCORM"
+     },
+     {
+      "en": "LMS Integration",
+      "ar": "التكامل مع أنظمة إدارة التعلّم LMS"
      }
     ]
    },
    {
     "h": {
-     "en": "Develop",
-     "ar": "التطوير"
+     "en": "AI & Content Creation",
+     "ar": "الذكاء الاصطناعي وصناعة المحتوى"
     },
     "items": [
      {
-      "en": "Courses in Articulate Storyline 360 and Adobe Captivate",
-      "ar": "دورات بـ Articulate Storyline 360 وAdobe Captivate"
+      "en": "AI Image Generation",
+      "ar": "توليد الصور بالذكاء الاصطناعي"
      },
      {
-      "en": "Triggers, variables, layers, states, slide master",
-      "ar": "المحفزات والمتغيرات والطبقات والحالات وSlide Master"
+      "en": "AI Video Creation",
+      "ar": "إنشاء الفيديو بالذكاء الاصطناعي"
      },
      {
-      "en": "Drag-and-drop, dial interactions, timelines, quizzes",
-      "ar": "سحب وإفلات، Dial، خطوط زمنية، اختبارات"
+      "en": "Microsoft Copilot",
+      "ar": "Microsoft Copilot"
      },
      {
-      "en": "Custom features with HTML, CSS and JavaScript",
-      "ar": "وظائف مخصصة بـ HTML وCSS وJavaScript"
-     },
-     {
-      "en": "SCORM publishing for LMS",
-      "ar": "النشر بصيغة SCORM لأنظمة LMS"
+      "en": "Educational Storyboarding",
+      "ar": "السيناريو التعليمي (Storyboard)"
      }
     ]
    },
    {
     "h": {
-     "en": "Produce and test",
-     "ar": "الإنتاج والاختبار"
+     "en": "Design & Multimedia",
+     "ar": "التصميم والوسائط المتعددة"
     },
     "items": [
      {
-      "en": "Graphics in Illustrator and Photoshop",
-      "ar": "تصميم الجرافيك بـ Illustrator وPhotoshop"
+      "en": "Adobe Illustrator",
+      "ar": "Adobe Illustrator"
      },
      {
-      "en": "Video in Premiere Pro, whiteboard animation in VideoScribe",
-      "ar": "الفيديو بـ Premiere Pro وفيديو Whiteboard بـ VideoScribe"
+      "en": "VideoScribe",
+      "ar": "VideoScribe"
      },
      {
-      "en": "QA of navigation, quizzes, interactions and media",
-      "ar": "اختبار جودة التنقل والاختبارات والتفاعلات والوسائط"
+      "en": "Freepik",
+      "ar": "Freepik"
+     },
+     {
+      "en": "Basic Video Editing",
+      "ar": "مونتاج فيديو أساسي"
      }
     ]
    }
@@ -182,29 +190,21 @@
     },
     "title": {
      "en": "E-Learning Developer",
-     "ar": "مطوّرة محتوى إلكتروني"
+     "ar": "مطوّرة تعلّم إلكتروني"
     },
-    "org": "Dolph Company",
+    "org": "Dolph",
     "points": [
      {
-      "en": "Developed interactive courses in Articulate Storyline 360 using triggers, variables, layers, states and slide master",
-      "ar": "طورت دورات تفاعلية بـ Storyline 360 باستخدام المحفزات والمتغيرات والطبقات والحالات وSlide Master"
+      "en": "Developing interactive e-learning content using Articulate Storyline 360.",
+      "ar": "تطوير محتوى تعلّم إلكتروني تفاعلي باستخدام Articulate Storyline 360."
      },
      {
-      "en": "Built gamified activities: drag-and-drop, dial interactions, timelines and interactive quizzes",
-      "ar": "بنيت أنشطة تحفيزية: سحب وإفلات، Dial، خطوط زمنية واختبارات تفاعلية"
+      "en": "Creating interactive learning activities and assessments.",
+      "ar": "إنشاء أنشطة تعليمية تفاعلية وتقييمات."
      },
      {
-      "en": "Integrated HTML, CSS and JavaScript into Storyline for custom functionality",
-      "ar": "دمجت HTML وCSS وJavaScript في Storyline لوظائف مخصصة"
-     },
-     {
-      "en": "Published SCORM-compliant courses for LMS; designed graphics (Illustrator, Photoshop) and edited videos (Premiere Pro)",
-      "ar": "نشرت دورات متوافقة مع SCORM لأنظمة LMS، وصممت الجرافيك (Illustrator وPhotoshop) وعدّلت الفيديو (Premiere Pro)"
-     },
-     {
-      "en": "Worked with instructional designers, graphic designers and project teams",
-      "ar": "تعاونت مع مصممين تعليميين ومصممي جرافيك وفرق المشاريع"
+      "en": "Supporting the development of engaging digital learning experiences.",
+      "ar": "دعم تطوير تجارب تعلّم رقمية جذابة."
      }
     ]
    },
@@ -214,26 +214,26 @@
      "ar": "نوفمبر 2024 - أكتوبر 2025"
     },
     "title": {
-     "en": "E-Learning Specialist and QA",
-     "ar": "أخصائية تعلّم إلكتروني ومراقبة جودة (QA)"
+     "en": "E-Learning Specialist & Quality Assurance",
+     "ar": "أخصائية تعلّم إلكتروني وضمان الجودة"
     },
-    "org": "Maharat Company",
+    "org": "Maharat",
     "points": [
      {
-      "en": "Developed and published SCORM-compliant courses in Storyline 360",
-      "ar": "طورت ونشرت دورات متوافقة مع SCORM بـ Storyline 360"
+      "en": "Reviewed e-learning content to ensure quality and consistency.",
+      "ar": "مراجعة محتوى التعلّم الإلكتروني لضمان الجودة والاتساق."
      },
      {
-      "en": "Produced whiteboard animation videos with VideoScribe",
-      "ar": "أنتجت فيديوهات Whiteboard بـ VideoScribe"
+      "en": "Supported quality assurance processes for digital learning materials.",
+      "ar": "دعم عمليات ضمان الجودة للمواد التعليمية الرقمية."
      },
      {
-      "en": "Created AI-generated images and videos and wrote prompts for educational content and multimedia",
-      "ar": "أنشأت صورًا وفيديوهات بالذكاء الاصطناعي وكتبت Prompts للمحتوى التعليمي والوسائط"
+      "en": "Created visual learning assets using AI-powered tools.",
+      "ar": "إنشاء مواد تعلّم بصرية باستخدام أدوات الذكاء الاصطناعي."
      },
      {
-      "en": "Tested navigation, quizzes, interactions, triggers, variables and multimedia; documented and verified bugs before release",
-      "ar": "اختبرت التنقل والاختبارات والتفاعلات والمحفزات والمتغيرات والوسائط، ووثّقت الأخطاء وتحققت منها قبل الإصدار"
+      "en": "Worked with educational multimedia tools, including VideoScribe.",
+      "ar": "العمل بأدوات الوسائط التعليمية، ومنها VideoScribe."
      }
     ]
    }
@@ -321,6 +321,14 @@
    "link": {
     "en": "View project",
     "ar": "شاهد المشروع"
+   },
+   "objectives": {
+    "en": "Learning objectives",
+    "ar": "أهداف التعلّم"
+   },
+   "overview": {
+    "en": "Project overview",
+    "ar": "نبذة عن المشروع"
    }
   },
   "contactH": {
@@ -334,6 +342,46 @@
   "emailLabel": {
    "en": "Email me",
    "ar": "راسلني"
+  },
+  "tagline2": {
+   "en": "Turning learning content into meaningful and interactive experiences.",
+   "ar": "أحوّل المحتوى التعليمي إلى تجارب هادفة وتفاعلية."
+  },
+  "cta3": {
+   "en": "Contact me",
+   "ar": "تواصل معي"
+  },
+  "educationH": {
+   "en": "Education",
+   "ar": "التعليم"
+  },
+  "education": [
+   {
+    "date": {
+     "en": "Graduation year: 2021",
+     "ar": "سنة التخرج: 2021"
+    },
+    "title": {
+     "en": "Bachelor's Degree in Educational Technology",
+     "ar": "بكالوريوس تكنولوجيا التعليم"
+    },
+    "org": {
+     "en": "Faculty of Specific Education - Ain Shams University",
+     "ar": "كلية التربية النوعية - جامعة عين شمس"
+    },
+    "points": [
+     {
+      "en": "Grade: Very Good",
+      "ar": "التقدير: جيد جدًا"
+     }
+    ]
+   }
+  ],
+  "linkedin": "",
+  "linkedinLabel": {
+   "en": "LinkedIn",
+   "ar": "لينكدإن"
   }
- }
+ },
+ "cv": ""
 }
